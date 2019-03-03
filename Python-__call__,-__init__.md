@@ -14,7 +14,7 @@ __init__: initialize the variables, receives them and initialize newly created o
 __call__: implements functional call 
 
 
-``class Foo: `
+`class Foo: `
 
     `def __call__(self, a, b, c): `
 
@@ -23,4 +23,4 @@ __call__: implements functional call
 
 `x = Foo()`
 
-`x(1, 2, 3)   # __call__``
+`x(1, 2, 3)   # __call__`
